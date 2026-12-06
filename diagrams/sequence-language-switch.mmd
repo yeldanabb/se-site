@@ -1,0 +1,22 @@
+sequenceDiagram
+  actor V as Visitor
+  participant UI as Language selector
+  participant I as i18n.js
+  participant S as localStorage
+  participant J as locale JSON file
+  participant D as Page DOM
+  V->>UI: Click RU
+  UI->>I: setLang ru
+  I->>J: fetch locales/ru.json
+  alt file loaded
+    J-->>I: translations
+    I->>D: replace text for all data-i18n keys
+    I->>D: update title, meta, html lang
+    I->>S: save language ru
+    I->>D: update URL parameter lang=ru
+    D-->>V: page shown in Russian
+  else fetch failed
+    J-->>I: error
+    I->>D: keep current text and show small notice
+    D-->>V: page stays usable
+  end

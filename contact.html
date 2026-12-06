@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-title-key="meta.contact.title" data-desc-key="meta.contact.desc">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Yeldana</title>
+  <meta name="description" content="How to contact Yeldana: email and GitHub, plus the site&#x27;s privacy statement.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme-boot.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+  <noscript><p class="noscript-note">This site needs JavaScript for its menu and language switcher. Please enable JavaScript.</p></noscript>
+
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-header reveal">
+      <h1 class="scribble" data-i18n="contact.h1">Contact</h1>
+      <p class="page-intro" data-i18n="contact.intro">I would be glad to hear from you about projects, studies or opportunities.</p>
+    </section>
+
+    <hr class="dombra-divider" aria-hidden="true">
+
+    <div class="section reveal">
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h2 data-i18n="contact.email.title">Email</h2>
+          <!-- The address is assembled by js/main.js from separate parts,
+               so it never appears as plain text in this HTML. -->
+          <p><a href="#" data-email-link></a></p>
+          <button type="button" class="btn btn-secondary copy-btn" data-email-copy>
+            <span class="copy-label" data-i18n="contact.copy" aria-live="polite">Copy email</span>
+          </button>
+        </div>
+
+        <div class="contact-card">
+          <h2 data-i18n="contact.github.title">GitHub</h2>
+          <p><a href="https://github.com/yeldanabb" rel="noopener noreferrer">github.com/yeldanabb</a></p>
+        </div>
+        <!-- LinkedIn card intentionally left out until a real profile URL is available:
+        <div class="contact-card">
+          <h2>LinkedIn</h2>
+          <p><a href="https://www.linkedin.com/in/YOUR-PROFILE" rel="noopener noreferrer">LinkedIn</a></p>
+        </div> -->
+      </div>
+    </div>
+
+    <hr class="dombra-divider" aria-hidden="true">
+
+    <section class="section reveal" id="privacy" aria-labelledby="privacy-h2">
+      <div class="privacy-box">
+        <h2 id="privacy-h2" data-i18n="contact.privacy.title">Privacy statement</h2>
+        <p data-i18n="contact.privacy.p1">This site has no accounts and collects no personal data from visitors. It uses no tracking cookies.</p>
+        <p data-i18n="contact.privacy.p2">Only your chosen language and theme are stored in your browser. The site does not publish private details such as a phone number or home address.</p>
+        <p data-i18n="contact.privacy.p3">Fonts (Noto Sans and Noto Serif, SIL Open Font License) are loaded from Google Fonts, so Google receives your IP address when a page loads.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

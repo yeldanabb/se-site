@@ -1,0 +1,42 @@
+classDiagram
+  class Page {
+    +header
+    +main
+    +footer
+  }
+  class I18nService {
+    +currentLang
+    +init()
+    +setLang(code)
+    +t(key)
+    +translate(root)
+    -loadDictionary(code)
+    -apply()
+  }
+  class LanguageSelector {
+    +render()
+    +onClick(code)
+  }
+  class Navigation {
+    +toggleMenu()
+    +markActivePage()
+  }
+  class ThemeToggle {
+    +theme
+    +toggle()
+  }
+  class RevealAnimator {
+    +observe()
+    +respectReducedMotion()
+  }
+  class LocaleFile {
+    +kk.json
+    +ru.json
+    +en.json
+  }
+  Page *-- Navigation
+  Page *-- LanguageSelector
+  Page *-- ThemeToggle
+  Page *-- RevealAnimator
+  LanguageSelector --> I18nService : calls
+  I18nService --> LocaleFile : fetches

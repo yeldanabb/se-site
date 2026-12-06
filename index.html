@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-title-key="meta.index.title" data-desc-key="meta.index.desc">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yeldana — Information Systems student</title>
+  <meta name="description" content="Personal website of Yeldana, a fourth-year Information Systems student at KBTU interested in AI, machine learning and data.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme-boot.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+  <noscript><p class="noscript-note">This site needs JavaScript for its menu and language switcher. Please enable JavaScript.</p></noscript>
+
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero reveal" aria-labelledby="home-h1">
+      <div class="hero-shapes" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-content">
+        <div>
+          <p class="hero-greeting" data-i18n="home.hero.greeting">Hello! I'm</p>
+          <h1 id="home-h1">Yeldana</h1>
+          <p class="hero-tagline" data-i18n="home.hero.tagline">Information Systems student, AI and data enthusiast.</p>
+          <p class="hero-intro" data-i18n="home.hero.intro">I'm a fourth-year Information Systems student at KBTU, interested in AI, machine learning and data. I like building small web apps and data projects, and I want to create intelligent, data-driven products that solve real problems.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html" data-i18n="home.hero.ctaProjects">See projects</a>
+            <a class="btn btn-secondary" href="contact.html" data-i18n="home.hero.ctaContact">Contact me</a>
+          </div>
+        </div>
+        <div class="portrait-frame">
+          <!-- To use your own photo: save it as assets/img/portrait.jpg (4:5 crop, under 300 KB)
+               and change the src below to assets/img/portrait.jpg -->
+          <img src="assets/img/portrait.jpg" alt="Portrait of Yeldana" data-i18n-attr="alt:home.hero.portraitAlt" width="480" height="600">
+        </div>
+      </div>
+    </section>
+
+    <hr class="dombra-divider" aria-hidden="true">
+
+    <!-- Highlights -->
+    <section class="section reveal" aria-labelledby="hl-h2">
+      <h2 id="hl-h2" data-i18n="home.hl.title">Highlights</h2>
+      <div class="highlight-grid">
+        <article class="highlight"><h3 data-i18n="home.hl1.title">Altyn Belgi</h3><p data-i18n="home.hl1.desc">Graduated from Daryn School with distinction in 2023.</p></article>
+        <article class="highlight"><h3 data-i18n="home.hl2.title">3rd place</h3><p data-i18n="home.hl2.desc">Republican Presidential Olympiad.</p></article>
+        <article class="highlight"><h3 data-i18n="home.hl3.title">Semester in Brno</h3><p data-i18n="home.hl3.desc">Academic mobility at Brno University of Technology, Czech Republic.</p></article>
+      </div>
+    </section>
+
+    <!-- Cards linking to the other pages -->
+    <section class="section reveal" aria-labelledby="cards-h2">
+      <h2 id="cards-h2" data-i18n="home.cards.title">Explore more</h2>
+      <div class="card-grid">
+        <a class="card" href="education.html">
+          <h3 data-i18n="home.cards.education.title">Education</h3>
+          <p data-i18n="home.cards.education.desc">From Daryn School in Kokshetau to KBTU, with a semester in Brno.</p>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="card" href="subjects.html">
+          <h3 data-i18n="home.cards.subjects.title">Subjects</h3>
+          <p data-i18n="home.cards.subjects.desc">Databases, algorithms, web development, machine learning, computer vision and NLP.</p>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="card" href="projects.html">
+          <h3 data-i18n="home.cards.projects.title">Projects and skills</h3>
+          <p data-i18n="home.cards.projects.desc">Web, computer vision and information retrieval projects, plus my skills.</p>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="card" href="plans.html">
+          <h3 data-i18n="home.cards.plans.title">Plans</h3>
+          <p data-i18n="home.cards.plans.desc">A master's degree and a career in AI and data science.</p>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

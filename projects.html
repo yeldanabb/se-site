@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-title-key="meta.projects.title" data-desc-key="meta.projects.desc">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects and skills — Yeldana</title>
+  <meta name="description" content="Projects by Yeldana: CitySync, automatic license plate recognition, document information retrieval and this website, plus technical skills.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme-boot.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+  <noscript><p class="noscript-note">This site needs JavaScript for its menu and language switcher. Please enable JavaScript.</p></noscript>
+
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-header reveal">
+      <h1 class="scribble" data-i18n="proj.h1">Projects and skills</h1>
+      <p class="page-intro" data-i18n="proj.intro">Selected projects and the tools I work with. Select a card to see its technologies.</p>
+    </section>
+
+    <hr class="dombra-divider" aria-hidden="true">
+
+    <!-- Projects: cards expand on click / Enter / Space -->
+    <section class="section reveal" aria-labelledby="projects-h2">
+      <h2 id="projects-h2" data-i18n="proj.list.title">Selected projects</h2>
+      <div class="project-list">
+        <article class="project-card reveal">
+          <h3 class="project-title">
+            <button type="button" class="project-toggle" aria-expanded="false" aria-controls="proj-1">
+              <span data-i18n="proj.p1.title">CitySync</span>
+              <svg class="chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </h3>
+          <p class="project-summary" data-i18n="proj.p1.desc">A web application for urban services and city-related information.</p>
+          <div class="project-details" id="proj-1" hidden>
+            <p class="project-tech-label" data-i18n="proj.tech">Technologies</p>
+            <ul class="tag-row">
+            <li class="tag">Python</li>
+            <li class="tag">Django REST Framework</li>
+            <li class="tag">React</li>
+            <li class="tag">Vite</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <h3 class="project-title">
+            <button type="button" class="project-toggle" aria-expanded="false" aria-controls="proj-2">
+              <span data-i18n="proj.p2.title">Automatic License Plate Recognition (ALPR)</span>
+              <svg class="chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </h3>
+          <p class="project-summary" data-i18n="proj.p2.desc">A computer vision project that detects vehicles and recognizes license plate text.</p>
+          <div class="project-details" id="proj-2" hidden>
+            <p class="project-tech-label" data-i18n="proj.tech">Technologies</p>
+            <ul class="tag-row">
+            <li class="tag">Python</li>
+            <li class="tag">YOLOv8</li>
+            <li class="tag">TrOCR</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <h3 class="project-title">
+            <button type="button" class="project-toggle" aria-expanded="false" aria-controls="proj-3">
+              <span data-i18n="proj.p3.title">Document Information Retrieval</span>
+              <svg class="chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </h3>
+          <p class="project-summary" data-i18n="proj.p3.desc">Ranking and retrieving documents with the BM25 and BM25F algorithms.</p>
+          <div class="project-details" id="proj-3" hidden>
+            <p class="project-tech-label" data-i18n="proj.tech">Technologies</p>
+            <ul class="tag-row">
+            <li class="tag">Python</li>
+            <li class="tag">NLP</li>
+            <li class="tag">BM25</li>
+            <li class="tag">BM25F</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <h3 class="project-title">
+            <button type="button" class="project-toggle" aria-expanded="false" aria-controls="proj-4">
+              <span data-i18n="proj.p4.title">This website</span>
+              <svg class="chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </h3>
+          <p class="project-summary" data-i18n="proj.p4.desc">A trilingual personal website built with plain HTML, CSS and JavaScript for a university software engineering assignment, vibe-coded with AI assistance.</p>
+          <div class="project-details" id="proj-4" hidden>
+            <p class="project-tech-label" data-i18n="proj.tech">Technologies</p>
+            <ul class="tag-row">
+            <li class="tag">HTML</li>
+            <li class="tag">CSS</li>
+            <li class="tag">JavaScript</li>
+            <li class="tag">bolt.new</li>
+            <li class="tag">Claude</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin-top: 1.5rem;">
+        <a class="btn btn-secondary" href="https://github.com/yeldanabb" rel="noopener noreferrer" data-i18n="proj.github">My GitHub</a>
+      </p>
+    </section>
+
+    <hr class="dombra-divider" aria-hidden="true">
+
+    <!-- Skills: grouped tags with three-step level dots (levels are self-assessed; adjust honestly) -->
+    <section class="section reveal" aria-labelledby="skills-h2">
+      <h2 id="skills-h2" data-i18n="skills.title">Skills</h2>
+      <div class="card-grid">
+        <div class="skill-group">
+          <h3 data-i18n="skills.g1">Programming</h3>
+          <ul class="tag-row">
+            <li class="skill"><span class="skill-name">Python</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="skills.comfortable">Comfortable</span></span></li>
+            <li class="skill"><span class="skill-name">SQL</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="skills.comfortable">Comfortable</span></span></li>
+            <li class="skill"><span class="skill-name">JavaScript</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+            <li class="skill"><span class="skill-name">TypeScript</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span><span data-i18n="skills.learning">Learning</span></span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="skills.g2">Data</h3>
+          <ul class="tag-row">
+            <li class="skill"><span class="skill-name">Pandas</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="skills.comfortable">Comfortable</span></span></li>
+            <li class="skill"><span class="skill-name">NumPy</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="skills.comfortable">Comfortable</span></span></li>
+            <li class="skill"><span class="skill-name" data-i18n="skills.dataAnalysis">data analysis</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+            <li class="skill"><span class="skill-name" data-i18n="skills.dataViz">data visualization</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="skills.g3">AI / ML</h3>
+          <ul class="tag-row">
+            <li class="skill"><span class="skill-name">Scikit-learn</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+            <li class="skill"><span class="skill-name" data-i18n="skills.ml">Machine Learning</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+            <li class="skill"><span class="skill-name">NLP</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+            <li class="skill"><span class="skill-name" data-i18n="skills.cv">Computer Vision</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span><span data-i18n="skills.learning">Learning</span></span></li>
+            <li class="skill"><span class="skill-name">YOLO</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span><span data-i18n="skills.learning">Learning</span></span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="skills.g4">Web</h3>
+          <ul class="tag-row">
+            <li class="skill"><span class="skill-name">React</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+            <li class="skill"><span class="skill-name">Django REST Framework</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+            <li class="skill"><span class="skill-name">HTML</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="skills.comfortable">Comfortable</span></span></li>
+            <li class="skill"><span class="skill-name">CSS</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="skills.comfortable">Comfortable</span></span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="skills.g5">Tools</h3>
+          <ul class="tag-row">
+            <li class="skill"><span class="skill-name">Git</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="skills.comfortable">Comfortable</span></span></li>
+            <li class="skill"><span class="skill-name">GitHub</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="skills.comfortable">Comfortable</span></span></li>
+            <li class="skill"><span class="skill-name">Power BI</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+            <li class="skill"><span class="skill-name">Jupyter Notebook</span><span class="skill-level"><span class="skill-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="skills.practising">Practising</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="skills-legend" data-i18n="skills.legend">Levels are my own assessment: more dots mean more experience.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
