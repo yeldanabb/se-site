@@ -44,20 +44,6 @@ python3 tools/check_site.py        # must print ALL CHECKS PASSED
 python3 tools/sync_fallback.py     # after editing locales/en.json or a page
 ```
 
-## Deploy (InfinityFree)
-1. Upload the **contents** of these items to `htdocs/`: all `.html` files, `css`, `js`, `locales`, `assets`, `.htaccess`.
-2. Do **not** upload `docs`, `ai-evidence`, `tools` or `.git`.
-3. Make sure `.htaccess` was uploaded (hidden file).
-4. Open the HTTPS URL and test every page in all three languages.
-
-## Replace the portrait
-Save your photo as `assets/img/portrait.jpg` (4:5 crop, under 300 KB) and change the `src` of the image in `index.html` from `assets/img/portrait-placeholder.svg` to `assets/img/portrait.jpg`.
-
-## Adding a fourth language (for example French)
-1. Create `locales/fr.json` with exactly the same keys as `en.json`.
-2. Add `'fr'` to `SUPPORTED` in `js/i18n.js`. The header button is generated from that list.
-3. Run `python3 tools/check_site.py`.
-
 ## Credits and licences
 - Fonts: Noto Sans and Noto Serif (SIL Open Font License), loaded from Google Fonts.
 - Icons and the dombra-string logo are drawn for this site as inline SVG.
